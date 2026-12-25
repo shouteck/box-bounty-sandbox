@@ -1,1 +1,1 @@
-{"v":1,"type":"solution","at":"2026-12-25T17:29:29.151Z","actor":"shouteck","n":107,"pullRequest":107,"author":"shouteck","commit":"b597db97874b3ccfe56cadff2d4fecd9994343b8","changed":["app.txt"],"added":[],"deleted":[],"payTo":{"state":"none"},"firstSight":{"local":"new","remote":"new"}}
+{"v":1,"type":"merged","at":"2026-12-25T17:29:40.695Z","actor":"shouteck","n":107,"mergeCommit":"536bc2ebd95c07a167be88de33567219b6b3a830"}
